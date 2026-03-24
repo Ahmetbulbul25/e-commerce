@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  
+  --color-primary-blue: #23A6F0;
+  --color-primary-green: #23856D;
+  --color-dark-blue: #252B42;
+  --color-second-text: #737373;
+  --color-light-gray: #FAFAFA;
+  --color-muted-color: #BDBDBD;
+  --color-alert-color: #E77C40;
+
+ 
+  --font-montserrat: "Montserrat", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply font-montserrat text-dark-blue bg-white;
+  }
+}
